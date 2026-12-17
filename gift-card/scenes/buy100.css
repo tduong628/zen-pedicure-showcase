@@ -1,0 +1,42 @@
+.s-buy100 {
+  background: #f9f6f1;
+  color: #2a1e14;
+  font-family: "Avenir Next", "Segoe UI", system-ui, Arial, sans-serif;
+  text-align: center;
+}
+
+.s-buy100 .background { position: absolute; inset: 0; background: #f9f6f1; }
+.s-buy100 .background img { width: 100%; height: 100%; object-fit: cover; }
+.s-buy100 .marble-wash { position: absolute; inset: 0; background: rgba(249,246,241,.72); pointer-events: none; }
+.s-buy100 img { display: block; opacity: 0; }
+.s-buy100 .eyebrow,
+.s-buy100 .counter,
+.s-buy100 .payoff { position: absolute; left: 64px; width: 952px; }
+.s-buy100 .eyebrow { top: 150px; color: #75561f; font-size: 42px; font-weight: 600; line-height: 1.25; letter-spacing: .2em; text-transform: uppercase; }
+.s-buy100 .letter-word { display: inline-block; white-space: nowrap; }
+.s-buy100 .letter { display: inline-block; opacity: 0; transform: translateY(24px); }
+.s-buy100 .gift-card { position: absolute; top: 270px; left: 110px; width: 860px; z-index: 2; opacity: 0; transform: translateY(500px) rotate(8deg); }
+.s-buy100 .fan { position: absolute; inset: 0; z-index: 1; }
+.s-buy100 .bonus-card { position: absolute; top: 865px; left: 325px; width: 430px; opacity: 0; transform-origin: bottom center; transform: translateY(-480px) rotate(0deg) scale(.75); }
+.s-buy100 .card-float { width: 100%; aspect-ratio: 1575 / 900; border-radius: 22px; background: #eadfcd; box-shadow: 0 34px 50px -26px rgba(36,26,18,.55); }
+.s-buy100 .card-float img { width: 100%; height: 100%; border-radius: 22px; }
+.s-buy100 .counter { top: 1310px; z-index: 3; }
+.s-buy100 .counter-reveal { opacity: 0; }
+.s-buy100 .amount { width: 700px; margin: 0 auto; color: #75561f; font: italic 400 230px/1 "Didot", "Bodoni 72", "Bodoni MT", "Times New Roman", serif; font-variant-numeric: tabular-nums lining-nums; }
+.s-buy100 .caption { margin-top: 8px; font-size: 48px; line-height: 1.25; font-weight: 500; }
+.s-buy100 .payoff { top: 1610px; z-index: 3; color: #4f381f; font: italic 400 84px/1.12 "Didot", "Bodoni 72", "Bodoni MT", "Hoefler Text", Georgia, serif; }
+.s-buy100 .line { display: block; white-space: nowrap; }
+.s-buy100 .word-mask { display: inline-block; overflow: hidden; padding: .12em; margin: -.12em; vertical-align: top; }
+.s-buy100 .rise-word {
+  display: inline-block;
+  padding: 0 .12em;
+  margin: 0 -.12em;
+  opacity: 0;
+  transform: translateY(110%);
+  color: transparent;
+  background: linear-gradient(105deg, #4f381f 0%, #4f381f 40%, #b08d57 50%, #4f381f 60%, #4f381f 100%);
+  background-size: 250% 100%;
+  background-position: 120% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+}

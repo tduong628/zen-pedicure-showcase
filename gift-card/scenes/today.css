@@ -1,0 +1,126 @@
+.s-today {
+  background: #f9f6f1;
+  color: #2a1e14;
+  font-family: "Avenir Next", "Segoe UI", system-ui, Arial, sans-serif;
+  font-weight: 500;
+}
+
+.s-today .background,
+.s-today .background img,
+.s-today .copy {
+  position: absolute;
+  inset: 0;
+}
+
+.s-today .marble-wash {
+  position: absolute;
+  inset: 0;
+  background: rgba(249,246,241,.72);
+  pointer-events: none;
+}
+
+.s-today .background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.s-today img {
+  display: block;
+  opacity: 0;
+}
+
+.s-today .copy {
+  z-index: 2;
+  text-align: center;
+}
+
+.s-today .headline,
+.s-today .support,
+.s-today .fact {
+  position: absolute;
+  left: 64px;
+  width: 952px;
+  margin: 0;
+}
+
+.s-today .headline {
+  font-family: "Didot", "Bodoni 72", "Bodoni MT", "Hoefler Text", Georgia, serif;
+  font-size: 108px;
+  font-weight: 400;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+.s-today .first {
+  top: 190px;
+  color: #4f381f;
+}
+
+.s-today .more {
+  top: 316px;
+  color: #75561f;
+  font-size: 96px;
+  font-style: italic;
+}
+
+.s-today .word-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding: .12em;
+  margin: -.12em;
+  vertical-align: top;
+}
+
+.s-today .word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(110%);
+}
+
+.s-today .sheen {
+  color: transparent;
+  background-image: linear-gradient(105deg, #75561f 0%, #75561f 40%, #b08d57 50%, #75561f 60%, #75561f 100%);
+  background-size: 250% 100%;
+  background-position: 120% 50%;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.s-today .support,
+.s-today .fact {
+  font-size: 54px;
+  line-height: 1.25;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.s-today .support { top: 500px; }
+.s-today .fact { top: 1610px; }
+
+.s-today .card {
+  position: absolute;
+  opacity: 0;
+}
+
+.s-today .card-float { transform: translateY(-8px); }
+
+.s-today .card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1575 / 900;
+  border-radius: 22px;
+  box-shadow: 0 34px 50px -26px rgba(36,26,18,.55);
+}
+
+.s-today .gift {
+  left: 180px;
+  top: 800px;
+  width: 760px;
+  transform: translateY(-160px) rotate(8deg);
+}
+
+.s-today .bonus { left: 250px; width: 620px; }
+.s-today .bonus-one { top: 950px; transform: translateY(-900px) rotate(6deg); }
+.s-today .bonus-two { top: 1070px; transform: translateY(-900px) rotate(-4deg); }
+.s-today .bonus-three { top: 1190px; transform: translateY(-900px) rotate(3deg); }

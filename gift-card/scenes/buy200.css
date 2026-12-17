@@ -1,0 +1,144 @@
+.s-buy200 {
+  background: #f9f6f1;
+  color: #2a1e14;
+  font-family: "Avenir Next", "Segoe UI", system-ui, Arial, sans-serif;
+  font-weight: 500;
+}
+
+.s-buy200 .background,
+.s-buy200 .bonus-stack,
+.s-buy200 .text-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.s-buy200 .background { background: #f9f6f1; }
+.s-buy200 .marble-wash { position: absolute; inset: 0; background: rgba(249,246,241,.72); pointer-events: none; }
+.s-buy200 img { display: block; width: 100%; height: 100%; opacity: 0; object-fit: cover; }
+.s-buy200 .background img { object-position: center; }
+.s-buy200 .bonus-stack { z-index: 1; }
+
+.s-buy200 .card {
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #eadfcd;
+  box-shadow: 0 34px 50px -26px rgba(36,26,18,.55);
+}
+
+.s-buy200 .gift-arrival {
+  position: absolute;
+  left: 130px;
+  top: 250px;
+  width: 820px;
+  height: 468.571px;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(-700px);
+}
+
+.s-buy200 .bonus-arrival {
+  position: absolute;
+  width: 600px;
+  height: 342.857px;
+  opacity: 0;
+  transform: translateX(-1100px);
+}
+
+.s-buy200 .vip-position {
+  position: absolute;
+  left: 430px;
+  top: 830px;
+  width: 600px;
+  height: 342.857px;
+  perspective: 1400px;
+  transform: rotate(5deg);
+  z-index: 3;
+}
+
+.s-buy200 .vip-arrival {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transform: translateX(1100px) rotateY(70deg);
+}
+
+.s-buy200 .text-layer { z-index: 4; }
+.s-buy200 .pill {
+  position: absolute;
+  top: 120px;
+  left: 340px;
+  width: 400px;
+  padding: 16px 20px;
+  border-radius: 60px;
+  background: #4f381f;
+  color: #ffffff;
+  text-align: center;
+  font-size: 46px;
+  font-weight: 600;
+  line-height: 1.2;
+  opacity: 0;
+  transform: scale(.6);
+}
+
+.s-buy200 .total {
+  position: absolute;
+  top: 1260px;
+  left: 64px;
+  width: 952px;
+  text-align: center;
+  color: #75561f;
+  font-family: "Didot", "Bodoni 72", "Bodoni MT", "Times New Roman", serif;
+  font-size: 230px;
+  font-weight: 400;
+  font-style: italic;
+  font-variant-numeric: tabular-nums lining-nums;
+  line-height: 1;
+  opacity: 0;
+}
+
+.s-buy200 .number { display: inline-block; width: 800px; }
+.s-buy200 .captions { position: absolute; top: 1520px; left: 64px; width: 952px; }
+.s-buy200 .caption {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-size: 48px;
+  line-height: 1.25;
+  opacity: 0;
+}
+
+.s-buy200 .payoff {
+  position: absolute;
+  top: 1630px;
+  left: 64px;
+  width: 952px;
+  text-align: center;
+  color: #4f381f;
+  font-family: "Didot", "Bodoni 72", "Bodoni MT", "Hoefler Text", Georgia, serif;
+  font-size: 84px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.12;
+}
+
+.s-buy200 .word-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding: .12em;
+  margin: -.12em;
+  vertical-align: top;
+}
+
+.s-buy200 .word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(110%);
+  background-image: linear-gradient(105deg, #4f381f 0%, #4f381f 40%, #b08d57 50%, #4f381f 60%, #4f381f 100%);
+  background-size: 250% 100%;
+  background-position: 120% 50%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}

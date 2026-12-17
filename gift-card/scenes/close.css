@@ -1,0 +1,141 @@
+.s-close {
+  background: #eadfcd;
+  color: #2a1e14;
+  font-family: "Avenir Next", "Segoe UI", system-ui, Arial, sans-serif;
+  font-weight: 500;
+}
+
+.s-close .background,
+.s-close .background img,
+.s-close .copy {
+  position: absolute;
+  inset: 0;
+}
+
+.s-close .background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.s-close img {
+  display: block;
+  opacity: 0;
+}
+
+.s-close .copy { text-align: center; }
+
+.s-close .logo {
+  position: absolute;
+  top: 50px;
+  left: 430px;
+  width: 220px;
+  opacity: 0;
+}
+
+.s-close .logo img { width: 220px; height: auto; }
+
+.s-close .headline,
+.s-close .address,
+.s-close .phone,
+.s-close .date {
+  position: absolute;
+  left: 64px;
+  width: 952px;
+  margin: 0;
+}
+
+.s-close .headline,
+.s-close .phone {
+  color: #4f381f;
+  font-family: "Didot", "Bodoni 72", "Bodoni MT", "Hoefler Text", Georgia, serif;
+  font-weight: 400;
+}
+
+.s-close .headline {
+  top: 270px;
+  font-size: 108px;
+  line-height: 1.08;
+}
+
+.s-close .headline-line { display: block; white-space: nowrap; }
+
+.s-close .word-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding: .12em;
+  margin: -.12em;
+  vertical-align: top;
+}
+
+.s-close .word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(110%);
+}
+
+.s-close .sheen {
+  color: transparent;
+  background-image: linear-gradient(105deg, #4f381f 0%, #4f381f 40%, #b08d57 50%, #4f381f 60%, #4f381f 100%);
+  background-size: 250% 100%;
+  background-position: 120% 50%;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.s-close .rule {
+  position: absolute;
+  left: 360px;
+  top: 520px;
+  width: 360px;
+  height: 2px;
+  background: #b08d57;
+  transform: scaleX(0);
+  transform-origin: center;
+}
+
+.s-close .address {
+  top: 560px;
+  font-size: 44px;
+  line-height: 1.25;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.s-close .phone {
+  top: 695px;
+  font-size: 76px;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+.s-close .letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.s-close .date {
+  top: 805px;
+  color: #75561f;
+  font-size: 54px;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.s-close .fine-print {
+  position: absolute;
+  left: 64px;
+  top: 1704px;
+  width: 952px;
+  height: 200px;
+  padding: 16px;
+  margin: 0;
+  border-radius: 16px;
+  background: rgba(249,246,241,.93);
+  font-size: 30px;
+  line-height: 1.35;
+  text-align: left;
+  opacity: 0;
+}

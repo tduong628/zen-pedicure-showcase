@@ -1,0 +1,33 @@
+.s-title {
+  background: #f9f6f1;
+  color: #2a1e14;
+  font-family: "Avenir Next", "Segoe UI", system-ui, Arial, sans-serif;
+  text-align: center;
+}
+
+.s-title .background { position: absolute; inset: 0; background: #f9f6f1; }
+.s-title .background img { width: 100%; height: 100%; object-fit: cover; }
+.s-title img { display: block; opacity: 0; }
+.s-title .logo { position: absolute; width: 420px; left: 330px; top: 300px; opacity: 0; transform: scale(.94); }
+.s-title .logo img { width: 100%; height: auto; }
+.s-title .eyebrow,
+.s-title .hero,
+.s-title .date { position: absolute; left: 64px; width: 952px; font-weight: 400; }
+.s-title .eyebrow { top: 700px; color: #75561f; font-size: 42px; font-weight: 600; line-height: 1.25; letter-spacing: .2em; text-transform: uppercase; }
+.s-title .letter-word { display: inline-block; white-space: nowrap; }
+.s-title .letter { display: inline-block; opacity: 0; transform: translateY(24px); }
+.s-title .hero { top: 800px; color: #4f381f; font: 400 132px/1.04 "Didot", "Bodoni 72", "Bodoni MT", "Hoefler Text", Georgia, serif; }
+.s-title .line { display: block; white-space: nowrap; }
+.s-title .word-mask { display: inline-block; overflow: hidden; padding: .12em; margin: -.12em; vertical-align: top; }
+.s-title .rise-word { display: inline-block; padding: 0 .12em; margin: 0 -.12em; opacity: 0; transform: translateY(110%); }
+.s-title .italic { font-style: italic; }
+.s-title .hero .rise-word {
+  color: transparent;
+  background: linear-gradient(105deg, #4f381f 0%, #4f381f 40%, #b08d57 50%, #4f381f 60%, #4f381f 100%);
+  background-size: 250% 100%;
+  background-position: 120% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.s-title .rule { position: absolute; top: 1160px; left: 340px; width: 400px; height: 2px; background: #b08d57; transform: scaleX(0); transform-origin: center; }
+.s-title .date { top: 1230px; font-size: 54px; font-weight: 500; line-height: 1.25; }
