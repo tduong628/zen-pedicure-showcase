@@ -70,7 +70,7 @@
   ZenShow.register({
     id: 'buy100',
     seconds: 10,
-    html: '<div class="background"><img src="assets/bg_marble.jpg" alt=""></div><div class="marble-wash"></div>' +
+    html: '<div class="background velvet"></div>' +
       '<p class="eyebrow outgoing" aria-label="$100 gift card"><span aria-hidden="true">' +
         letters('$100 gift card') + '</span></p>' +
       '<div class="fan" aria-label="20 cards x $5 each">' + fan + '</div>' +

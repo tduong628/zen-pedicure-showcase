@@ -1,0 +1,30 @@
+.s-rose { background: var(--wine); color: var(--cream); text-align: center; text-shadow: 0 3px 16px rgba(0,0,0,.75); }
+.s-rose .copy { position: absolute; inset: 0; }
+.s-rose .eyebrow, .s-rose .name, .s-rose .who, .s-rose .book, .s-rose .dates { position: absolute; left: 64px; width: 952px; }
+.s-rose .line { display: block; white-space: nowrap; }
+.s-rose .word-mask { display: inline-block; overflow: hidden; padding: .12em; margin: -.12em; vertical-align: top; }
+.s-rose .word { display: inline-block; }
+.s-rose .eyebrow { top: 372px; font: 600 46px/1.2 var(--sans); letter-spacing: .3em; text-transform: uppercase; color: var(--gold-hi); }
+.s-rose .name { top: 444px; font: 400 124px/1.06 var(--serif); }
+.s-rose .name .line:last-of-type { font-style: italic; }
+.s-rose .price { position: absolute; top: 716px; left: 0; width: 1080px; display: flex; justify-content: center; align-items: flex-end; gap: 30px; }
+.s-rose .now {
+  font: 400 340px/.94 var(--money);
+  font-variant-numeric: lining-nums;
+  padding: 0 8px;
+  color: transparent;
+  background: var(--metal);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-shadow: none;
+}
+.s-rose .was { position: relative; margin-bottom: 36px; font: 400 116px/1 var(--money); font-variant-numeric: lining-nums; color: #dcc08a; }
+.s-rose .was::after { content: ""; position: absolute; left: -10px; right: -10px; top: 52%; height: 8px; background: var(--cream); transform: rotate(-9deg); box-shadow: 0 2px 8px rgba(0,0,0,.7); }
+.s-rose .band { position: absolute; top: 1052px; left: 0; width: 1080px; padding: 16px 0; background: var(--ribbon); border-top: 4px solid var(--gold); border-bottom: 4px solid var(--gold); box-shadow: 0 24px 40px -18px rgba(0,0,0,.85); font: 600 54px/1.22 var(--sans); }
+.s-rose .who { top: 1248px; font: 400 52px/1.22 var(--serif); }
+.s-rose .book { top: 1390px; font: italic 400 58px/1.2 var(--serif); color: var(--gold-hi); }
+.s-rose .dates { top: 1468px; font: 400 66px/1.2 var(--money); font-variant-numeric: lining-nums; }
+.s-rose .logo { position: absolute; top: 1560px; left: 438px; width: 204px; height: 176px; }
+.s-rose .logo img { width: 100%; height: 100%; object-fit: contain; }
+.s-rose .petal { position: absolute; top: 0; width: 46px; height: 38px; border-radius: 80% 10% 70% 40%; background: linear-gradient(135deg, #d8203c, #6d0716); box-shadow: 0 6px 12px rgba(0,0,0,.5); }

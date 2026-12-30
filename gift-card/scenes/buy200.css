@@ -1,6 +1,7 @@
 .s-buy200 {
-  background: #f9f6f1;
-  color: #2a1e14;
+  background: #24040b;
+  color: #f8ecd8;
+  text-shadow: 0 3px 16px rgba(0,0,0,.7);
   font-family: "Avenir Next", "Segoe UI", system-ui, Arial, sans-serif;
   font-weight: 500;
 }
@@ -12,10 +13,7 @@
   inset: 0;
 }
 
-.s-buy200 .background { background: #f9f6f1; }
-.s-buy200 .marble-wash { position: absolute; inset: 0; background: rgba(249,246,241,.72); pointer-events: none; }
 .s-buy200 img { display: block; width: 100%; height: 100%; opacity: 0; object-fit: cover; }
-.s-buy200 .background img { object-position: center; }
 .s-buy200 .bonus-stack { z-index: 1; }
 
 .s-buy200 .card {
@@ -23,8 +21,8 @@
   height: 100%;
   border-radius: 22px;
   overflow: hidden;
-  background: #eadfcd;
-  box-shadow: 0 34px 50px -26px rgba(36,26,18,.55);
+  background: #4a0814;
+  box-shadow: 0 34px 50px -26px rgba(0,0,0,.8);
 }
 
 .s-buy200 .gift-arrival {
@@ -72,7 +70,7 @@
   width: 400px;
   padding: 16px 20px;
   border-radius: 60px;
-  background: #4f381f;
+  background: #f8ecd8;
   color: #ffffff;
   text-align: center;
   font-size: 46px;
@@ -88,7 +86,7 @@
   left: 64px;
   width: 952px;
   text-align: center;
-  color: #75561f;
+  color: #f7dc8f;
   font-family: "Didot", "Bodoni 72", "Bodoni MT", "Times New Roman", serif;
   font-size: 230px;
   font-weight: 400;
@@ -115,7 +113,7 @@
   left: 64px;
   width: 952px;
   text-align: center;
-  color: #4f381f;
+  color: #f8ecd8;
   font-family: "Didot", "Bodoni 72", "Bodoni MT", "Hoefler Text", Georgia, serif;
   font-size: 84px;
   font-weight: 400;
@@ -135,10 +133,14 @@
   display: inline-block;
   opacity: 0;
   transform: translateY(110%);
-  background-image: linear-gradient(105deg, #4f381f 0%, #4f381f 40%, #b08d57 50%, #4f381f 60%, #4f381f 100%);
+  background-image: linear-gradient(105deg, #f8ecd8 0%, #f8ecd8 40%, #e2a63c 50%, #f8ecd8 60%, #f8ecd8 100%);
   background-size: 250% 100%;
   background-position: 120% 50%;
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
 }
+
+.s-buy200 .pill { background: var(--ribbon); border: 3px solid var(--gold-hi); color: var(--cream); left: 337px; }
+.s-buy200 .number { color: transparent; background: var(--metal); -webkit-background-clip: text; background-clip: text; text-shadow: none; }
+.s-buy200 .word { text-shadow: none; }

@@ -1,15 +1,12 @@
 .s-vip {
-  background: #241a12;
-  color: #f3e3b8;
+  background: #24040b;
+  color: #f8ecd8;
   font-family: "Avenir Next", "Segoe UI", system-ui, Arial, sans-serif;
   font-weight: 500;
 }
 
 .s-vip .background,
 .s-vip .text-layer { position: absolute; inset: 0; }
-.s-vip .background {
-  background: radial-gradient(ellipse at 30% 25%, #4f381f 0%, #241a12 72%);
-}
 
 .s-vip .card-position {
   position: absolute;
@@ -31,8 +28,8 @@
   height: 100%;
   overflow: hidden;
   border-radius: 22px;
-  background: #4f381f;
-  box-shadow: 0 34px 50px -26px rgba(36,26,18,.55);
+  background: #4a0814;
+  box-shadow: 0 34px 50px -26px rgba(0,0,0,.8);
 }
 
 .s-vip .card img {
@@ -56,7 +53,7 @@
   top: 800px;
   left: 64px;
   width: 952px;
-  color: #d9bb86;
+  color: #f7dc8f;
   font-size: 42px;
   font-weight: 600;
   line-height: 1.25;
@@ -84,7 +81,7 @@
   font-size: 54px;
   font-weight: 500;
   line-height: 1.25;
-  color: #f3e3b8;
+  color: #f8ecd8;
 }
 
 .s-vip .diamond {
@@ -93,7 +90,7 @@
   left: 0;
   width: 14px;
   height: 14px;
-  background: #d9bb86;
+  background: #f7dc8f;
   opacity: 0;
   transform: rotate(0deg) scale(0);
 }
@@ -107,3 +104,5 @@
 }
 
 .s-vip .word { display: inline-block; opacity: 0; transform: translateY(110%); }
+.s-vip .text-layer { text-shadow: 0 3px 16px rgba(0,0,0,.7); }
+.s-vip .eyebrow { text-wrap: balance; }

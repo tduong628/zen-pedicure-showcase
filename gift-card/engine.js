@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var END_DATE = '2027-01-31';
+  var GIFT_END = '2027-01-31'; // default last day a scene may play (New York)
   var FALLBACK = '../';
   var W = 1080, H = 1920;
   var RIBBON_HALF_MS = 600;
@@ -96,19 +96,18 @@
   }
 
   function start() {
-    var today = getToday();
-    if (today > END_DATE) {
-      location.replace(FALLBACK);
-      return;
-    }
     var stage = document.getElementById('stage');
     if (!stage || !scenes.length) return;
 
     var only = params.get('scene');
-    var list = scenes;
-    if (only) {
-      list = scenes.filter(function (s) { return s.id === only; });
-      if (!list.length) list = scenes;
+    function playlistFor(day) {
+      var eligible = scenes.filter(function (s) { return day <= (s.until || GIFT_END); });
+      var wanted = eligible.filter(function (s) { return s.id === only; });
+      return wanted.length ? wanted : eligible;
+    }
+    if (!playlistFor(getToday()).length) {
+      location.replace(FALLBACK);
+      return;
     }
 
     function fit() {
@@ -143,16 +142,30 @@
     var bar = document.createElement('div');
     bar.id = 'progress';
     stage.appendChild(bar);
-    var loopMs = list.reduce(function (n, s) { return n + (s.seconds || 5) * 1000; }, 0);
-
-    var idx = 0;
+    var barAnimation = null;
+    var list = [], listDate = '', loopMs = 0, idx = 0;
 
     function playNext(covered) {
+      var today = getToday();
+      if (today !== listDate) {
+        // A new day (kiosk left on overnight) restarts the loop with that day's scenes.
+        listDate = today;
+        var next = playlistFor(today);
+        var ids = next.map(function (s) { return s.id; }).join(',');
+        if (!next.length) { location.replace(FALLBACK); return; }
+        if (ids !== stage.getAttribute('data-playlist')) {
+          list = next;
+          idx = 0;
+          loopMs = list.reduce(function (n, s) { return n + (s.seconds || 5) * 1000; }, 0);
+          stage.setAttribute('data-playlist', ids);
+        }
+      }
       if (idx >= list.length) idx = 0;
       if (idx === 0) {
         if (Date.now() - loadedAt > RELOAD_MS) { location.reload(); return; }
         if (bar.animate) {
-          bar.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }],
+          if (barAnimation) barAnimation.cancel();
+          barAnimation = bar.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }],
             { duration: loopMs, easing: 'linear', fill: 'forwards' });
         }
       }

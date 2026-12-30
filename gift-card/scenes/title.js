@@ -58,16 +58,17 @@
   ZenShow.register({
     id: 'title',
     seconds: 9,
-    html: '<div class="background"><img src="assets/bg_marble.jpg" alt=""></div>' +
+    html: '<div class="background velvet"></div>' +
       '<div class="logo"><img src="assets/zen_logo.png" alt="Zen Nail Spa"></div>' +
-      '<p class="eyebrow outgoing" aria-label="Holiday Gift Card Event"><span aria-hidden="true">' +
-        letters('Holiday Gift Card Event') + '</span></p>' +
-      '<h1 class="hero outgoing" aria-label="Give the Gift of Beauty"><span aria-hidden="true">' +
+      '<p class="eyebrow outgoing" aria-label="Valentine Gift Card Event"><span aria-hidden="true">' +
+        letters('Valentine Gift Card Event') + '</span></p>' +
+      '<h1 class="hero outgoing" aria-label="Give the Gift of Love"><span aria-hidden="true">' +
         '<span class="line">' + words('Give the Gift') + '</span>' +
-        '<span class="line">' + words('of Beauty', 'Beauty') + '</span></span></h1>' +
+        '<span class="line">' + words('of Love', 'Love') + '</span></span></h1>' +
       '<div class="rule" aria-hidden="true"></div>' +
       '<p class="date outgoing" aria-label="Through January 31, 2027"><span aria-hidden="true">' +
-        words('Through January 31, 2027') + '</span></p>',
+        words('Through January 31, 2027') + '</span></p>' +
+      '<p class="love outgoing">For someone you love</p>',
     enter: function (el, api) {
       revealImages(el, api);
       api.animate(el.querySelector('.background'), [
@@ -87,6 +88,9 @@
         { transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }
       ], { duration: 700, delay: 3800, easing: OUT, fill: 'both' });
       rise(el.querySelector('.date'), api, 4300);
+      api.animate(el.querySelector('.love'), [
+        { opacity: 0, transform: 'translateY(30px)' }, { opacity: 1, transform: 'translateY(0)' }
+      ], { duration: 900, delay: 5000, easing: OUT, fill: 'backwards' });
       sheen(el.querySelector('.hero'), api, 5500);
     },
     exit: function (el, api) {

@@ -67,9 +67,9 @@
   ZenShow.register({
     id: 'close',
     seconds: 11,
-    html: '<div class="background" aria-hidden="true"><img alt=""></div>' +
+    html: '<div class="background gift-box" aria-hidden="true"></div>' +
       '<div class="copy">' +
-        '<div class="logo"><img data-src="assets/zen_logo.png" alt="Zen Nail Spa" width="260" height="168"></div>' +
+        '<div class="logo"><img data-src="assets/zen_logo.png" alt="Zen Nail Spa" width="280" height="241"></div>' +
         '<h1 class="headline" aria-label="Ask us at the front desk">' +
           '<span class="headline-line">' + words('Ask us at the', true) + '</span>' +
           '<span class="headline-line">' + words('front desk', true) + '</span>' +
@@ -81,8 +81,6 @@
         '<p class="fine-print">Bonus cards: one per visit. Cannot be combined with other promotions or other bonus cards. Can be used with reward points and VIP perks. Not redeemable for cash. No expiration date.</p>' +
       '</div>',
     enter: function (el, api) {
-      el.querySelector('.background img').setAttribute('data-src',
-        api.today <= '2026-12-25' ? 'assets/bg_box_christmas.jpg' : 'assets/bg_box_ribbon.jpg');
       loadImages(el, api);
       api.animate(el.querySelector('.background'), [
         { transform: 'scale(1)' }, { transform: 'scale(1.06)' }

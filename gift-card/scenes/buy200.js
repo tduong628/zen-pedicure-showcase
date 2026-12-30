@@ -101,7 +101,7 @@
   ZenShow.register({
     id: 'buy200',
     seconds: 11,
-    html: '<div class="background"><img src="assets/bg_marble.jpg" alt=""></div><div class="marble-wash"></div>' +
+    html: '<div class="background velvet"></div>' +
       '<div class="bonus-stack" aria-hidden="true">' + stack + '</div>' +
       '<div class="gift-arrival"><div class="card-float card">' +
       '<img src="assets/card_gift200.jpg" alt=""></div></div>' +

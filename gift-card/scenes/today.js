@@ -81,7 +81,7 @@
   ZenShow.register({
     id: 'today',
     seconds: 9,
-    html: '<div class="background" aria-hidden="true"><img data-src="assets/bg_marble.jpg" alt=""></div><div class="marble-wash"></div>' +
+    html: '<div class="background velvet" aria-hidden="true"></div>' +
       '<div class="copy">' +
         '<h1 class="headline first" aria-label="Use it today.">' + words('Use it today.') + '</h1>' +
         '<p class="headline more" aria-label="Come back for more.">' + words('Come back for more.', true) + '</p>' +

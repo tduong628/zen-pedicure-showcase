@@ -38,7 +38,7 @@
   ZenShow.register({
     id: 'vip',
     seconds: 10,
-    html: '<div class="background"></div><div class="card-position">' +
+    html: '<div class="background velvet"></div><div class="card-position">' +
       '<div class="card-arrival"><div class="card-tilt"><div class="card-float">' +
       '<div class="card"><img src="assets/card_vip.jpg" alt="">' +
       '<div class="light-strip" aria-hidden="true"></div></div></div></div></div></div>' +

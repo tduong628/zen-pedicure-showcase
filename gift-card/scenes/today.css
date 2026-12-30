@@ -1,29 +1,17 @@
 .s-today {
-  background: #f9f6f1;
-  color: #2a1e14;
+  background: #24040b;
+  color: #f8ecd8;
+  text-shadow: 0 3px 16px rgba(0,0,0,.7);
   font-family: "Avenir Next", "Segoe UI", system-ui, Arial, sans-serif;
   font-weight: 500;
 }
 
-.s-today .background,
-.s-today .background img,
 .s-today .copy {
   position: absolute;
   inset: 0;
 }
 
-.s-today .marble-wash {
-  position: absolute;
-  inset: 0;
-  background: rgba(249,246,241,.72);
-  pointer-events: none;
-}
 
-.s-today .background img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
 
 .s-today img {
   display: block;
@@ -54,12 +42,12 @@
 
 .s-today .first {
   top: 190px;
-  color: #4f381f;
+  color: #f8ecd8;
 }
 
 .s-today .more {
   top: 316px;
-  color: #75561f;
+  color: #f7dc8f;
   font-size: 96px;
   font-style: italic;
 }
@@ -80,7 +68,7 @@
 
 .s-today .sheen {
   color: transparent;
-  background-image: linear-gradient(105deg, #75561f 0%, #75561f 40%, #b08d57 50%, #75561f 60%, #75561f 100%);
+  background-image: var(--metal);
   background-size: 250% 100%;
   background-position: 120% 50%;
   background-clip: text;
@@ -110,7 +98,7 @@
   height: auto;
   aspect-ratio: 1575 / 900;
   border-radius: 22px;
-  box-shadow: 0 34px 50px -26px rgba(36,26,18,.55);
+  box-shadow: 0 34px 50px -26px rgba(0,0,0,.8);
 }
 
 .s-today .gift {
@@ -124,3 +112,4 @@
 .s-today .bonus-one { top: 950px; transform: translateY(-900px) rotate(6deg); }
 .s-today .bonus-two { top: 1070px; transform: translateY(-900px) rotate(-4deg); }
 .s-today .bonus-three { top: 1190px; transform: translateY(-900px) rotate(3deg); }
+.s-today .sheen { text-shadow: none; }
