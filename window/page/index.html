@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<title>Zen Window Show</title>
+<style>
+@font-face { font-family: Cormorant; font-style: normal; font-weight: 300 700; src: url(fonts/cormorant.woff2); }
+@font-face { font-family: Cormorant; font-style: italic; font-weight: 300 700; src: url(fonts/cormorant-italic.woff2); }
+@font-face { font-family: Jost; font-style: normal; font-weight: 300 600; src: url(fonts/jost.woff2); }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #0b0706; cursor: none; user-select: none; }
+#stage { position: absolute; width: 1920px; height: 1080px; transform-origin: 0 0; overflow: hidden; background: #0b0706; }
+.scene, .layer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.scene { overflow: hidden; perspective: 2200px; }
+img { display: block; }
+.ghost { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.card { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; box-shadow: 0 30px 90px rgba(0,0,0,.7); }
+.card > img, .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.piece { position: absolute; top: 0; height: 1080px; background-size: 1920px 1080px; background-repeat: no-repeat; }
+.edge { position: absolute; left: -90px; top: -40px; width: 90px; height: 1160px; background: linear-gradient(90deg, rgba(247,220,143,0), #f7dc8f 55%, #b28342 80%, rgba(178,131,66,0)); }
+.sweep { position: absolute; top: -120px; left: 0; width: 420px; height: 1320px; opacity: 0;
+  background: linear-gradient(90deg, rgba(255,250,235,0), rgba(255,250,235,.42) 50%, rgba(255,250,235,0)); }
+.nail.cream { background: #fbf7f4; color: #0d3f3c; }
+.nail.teal { background: #0b3836; color: #fbf7f4; }
+.backing { position: absolute; top: 90px; width: 900px; height: 900px; border: 4px solid #b28342; }
+.photo { position: absolute; top: 90px; width: 900px; height: 900px; box-shadow: 0 34px 70px rgba(20,8,4,.38); }
+.photo img { width: 900px; height: 900px; object-fit: contain; }
+.words { position: absolute; top: 0; width: 820px; height: 1080px; display: flex; flex-direction: column; justify-content: center; }
+.headline { font: 600 132px/1.04 Cormorant, Georgia, serif; }
+.word { display: inline-block; white-space: nowrap; }
+.letter { display: inline-block; }
+.word.accent { font-style: italic; color: #b28342; }
+.teal .word.accent { color: #f2cf7a; }
+.rule { width: 190px; height: 5px; background: #b28342; margin: 52px 0 40px; transform-origin: 0 50%; }
+.salon { font: 600 44px/1.3 Jost, "Segoe UI", sans-serif; letter-spacing: .2em; text-transform: uppercase; }
+.motto { font: italic 500 58px/1.3 Cormorant, Georgia, serif; margin-top: 14px; }
+</style>
+<style>
+.nail.cream { background: #ebe4e0; color: #2d4140; }
+.nail.teal { background: #322417; color: #ebe4e0; }
+.backing, .rule { border-color: #ad8c59; }
+.rule { background: #ad8c59; }
+.word.accent { color: #795b30; }
+.teal .word.accent { color: #dec38a; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="playlist.js"></script>
+<script src="photos.js"></script>
+<script src="timeline.js"></script>
+<script src="show.js"></script>
+<script src="fps.js"></script>
+</body>
+</html>
